@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jar World – A cozy color sort puzzle</title>
+<meta name="description" content="Jar World is a cozy, offline color sort puzzle for iPhone. Sort colorful items into painted jars across magical worlds, with little helpers, daily puzzles and Hard and Extreme levels.">
+<meta property="og:title" content="Jar World – A cozy color sort puzzle">
+<meta property="og:description" content="Sort colorful items into painted jars across magical worlds. Free on the App Store.">
+<meta property="og:image" content="https://oohh1417-sketch.github.io/img/jar-world-icon.jpg">
+<meta property="og:type" content="website">
+<meta name="apple-itunes-app" content="app-id=6839281557">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    --bg1: #2a1660; --bg2: #4b2a9a; --card: rgba(255,255,255,.08);
+    --line: rgba(255,255,255,.16); --text: #fff8ec; --soft: #d9cff5;
+    --gold: #ffc74a; --gold2: #f39a1d;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg1) radial-gradient(1200px 700px at 50% -10%, var(--bg2), var(--bg1) 70%) no-repeat;
+    min-height: 100vh; line-height: 1.5;
+  }
+  .stars { position: fixed; inset: 0; pointer-events: none; opacity: .55;
+    background-image:
+      radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 78% 12%, #fff 50%, transparent 51%),
+      radial-gradient(2px 2px at 88% 40%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 30% 62%, #fff 50%, transparent 51%),
+      radial-gradient(2px 2px at 6% 82%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 60% 88%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 46% 30%, #fff 50%, transparent 51%); }
+  main { position: relative; max-width: 920px; margin: 0 auto; padding: 48px 16px 32px; text-align: center; }
+  .icon { width: 148px; height: 148px; border-radius: 33px; display: block; margin: 0 auto 22px;
+    box-shadow: 0 14px 40px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.12); }
+  h1 { font-size: clamp(38px, 9vw, 58px); margin: 0; letter-spacing: .5px; line-height: 1.1; }
+  .tag { font-size: clamp(17px, 4.5vw, 21px); color: var(--soft); margin: 10px 0 26px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+    background: linear-gradient(180deg, var(--gold), var(--gold2)); color: #3b1d00;
+    font-weight: 800; font-size: 19px; padding: 15px 28px; border-radius: 999px;
+    box-shadow: 0 6px 0 #b86a0c, 0 12px 26px rgba(0,0,0,.35); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 3px 0 #b86a0c, 0 8px 18px rgba(0,0,0,.35); }
+  .btn svg { width: 22px; height: 22px; }
+  .small { font-size: 14px; color: var(--soft); margin-top: 14px; }
+  .shots { display: flex; gap: 16px; justify-content: center; margin: 40px 0 8px; }
+  .shots img { width: 31%; max-width: 250px; height: auto; border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+  section.about { background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+    padding: 24px 22px; margin: 32px auto 0; max-width: 680px; text-align: left; }
+  section.about h2 { margin: 0 0 8px; font-size: 22px; }
+  section.about p { margin: 0 0 12px; color: var(--text); }
+  section.about ul { margin: 0; padding-left: 20px; color: var(--soft); }
+  section.about li { margin: 4px 0; }
+  footer { position: relative; text-align: center; padding: 28px 16px 40px; color: var(--soft); font-size: 15px; }
+  footer a { color: var(--gold); text-decoration: none; font-weight: 600; }
+  footer a:hover, footer a:focus { text-decoration: underline; }
+  footer .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-bottom: 12px; }
+  @media (max-width: 520px) {
+    main { padding-top: 36px; }
+    .icon { width: 120px; height: 120px; border-radius: 27px; }
+    .shots { gap: 8px; }
+    .shots img { border-radius: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<main>
+  <img class="icon" src="img/jar-world-icon.jpg" width="148" height="148" alt="Jar World app icon">
+  <h1>Jar World</h1>
+  <p class="tag">A cozy color sort puzzle for iPhone</p>
+
+  <a class="btn" href="https://apps.apple.com/app/jar-world/id6839281557">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1Zm-7 16a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1Z"/></svg>
+    Download on the App Store
+  </a>
+  <p class="small">Free to play · Works offline · Optional purchase to remove ads</p>
+
+  <div class="shots">
+    <img src="img/screen-1.jpg" width="540" height="1168" alt="Jar World home screen" loading="lazy">
+    <img src="img/screen-2.jpg" width="540" height="1168" alt="Sorting colorful fish into jars in Bubble Reef" loading="lazy">
+    <img src="img/screen-4.jpg" width="540" height="1168" alt="A little helper fixing a cracked jar" loading="lazy">
+  </div>
+
+  <section class="about">
+    <h2>About the game</h2>
+    <p>Sort colorful fish, flowers, gems and treats into painted jars until every jar holds just one color. Travel from the sea all the way up to the stars, one magical world at a time.</p>
+    <ul>
+      <li>Relaxing puzzles you can play anywhere, even without internet</li>
+      <li>Each world has its own jars, music and little helpers</li>
+      <li>A new daily puzzle every day</li>
+      <li>Hard and Extreme levels when you want a challenge</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <div class="links">
+    <a href="https://apps.apple.com/app/jar-world/id6839281557">App Store</a>
+    <a href="https://oohh1417-sketch.github.io/firefly-jars/privacy.html">Privacy Policy</a>
+    <a href="mailto:fireflyjars.support@gmail.com">Support: fireflyjars.support@gmail.com</a>
+  </div>
+  <div>© 2026 Jar World. All rights reserved.</div>
+</footer>
+</body>
+</html>
